@@ -1,23 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="sq.jenkins.CalculatorTest" time="0.141" tests="5" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="sq.jenkins.CalculatorTest" time="0.049" tests="5" errors="0" skipped="0" failures="0" flakes="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
-    <property name="java.class.path" value="C:\Users\mahal\eclipse-workspace\jenkins\target\test-classes;C:\Users\mahal\eclipse-workspace\jenkins\target\classes;C:\Users\mahal\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\mahal\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.class.path" value="C:\Users\mahal\eclipse-workspace\jenkins\target\test-classes;C:\Users\mahal\eclipse-workspace\jenkins\target\classes;C:\Users\mahal\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\mahal\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar"/>
     <property name="java.vm.vendor" value="Eclipse Adoptium"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
     <property name="java.vendor.url" value="https://adoptium.net/"/>
-    <property name="user.timezone" value="Asia/Calcutta"/>
     <property name="os.name" value="Windows 11"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="C:\Users\mahal\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.10.v20260205-0638\jre\bin"/>
-    <property name="sun.java.command" value="C:\Users\mahal\AppData\Local\Temp\surefire6586670373236231471\surefirebooter-20261214014940115_3.jar C:\Users\mahal\AppData\Local\Temp\surefire6586670373236231471 2026-12-14T01-49-39_812-jvmRun1 surefire-20261214014940115_1tmp surefire_0-20261214014940115_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\mahal\AppData\Local\Temp\surefire8013377585900439054\surefirebooter-20261214063055459_3.jar C:\Users\mahal\AppData\Local\Temp\surefire8013377585900439054 2026-12-14T06-30-55_201-jvmRun1 surefire-20261214063055459_1tmp surefire_0-20261214063055459_2tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="surefire.test.class.path" value="C:\Users\mahal\eclipse-workspace\jenkins\target\test-classes;C:\Users\mahal\eclipse-workspace\jenkins\target\classes;C:\Users\mahal\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\mahal\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="surefire.test.class.path" value="C:\Users\mahal\eclipse-workspace\jenkins\target\test-classes;C:\Users\mahal\eclipse-workspace\jenkins\target\classes;C:\Users\mahal\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\mahal\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\mahal"/>
     <property name="user.language" value="en"/>
@@ -30,7 +29,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\mahal\AppData\Local\Temp\surefire6586670373236231471\surefirebooter-20261214014940115_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\mahal\AppData\Local\Temp\surefire8013377585900439054\surefirebooter-20261214063055459_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.10+7-LTS"/>
@@ -45,7 +44,6 @@
     <property name="localRepository" value="C:\Users\mahal\.m2\repository"/>
     <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
     <property name="java.io.tmpdir" value="C:\Users\mahal\AppData\Local\Temp\"/>
-    <property name="sonar.token" value="sqp_eba0eb9e810df2e92d01c5e5f1a83b4d98a02fcc"/>
     <property name="java.version" value="21.0.10"/>
     <property name="user.dir" value="C:\Users\mahal\eclipse-workspace\jenkins"/>
     <property name="os.arch" value="amd64"/>
@@ -60,9 +58,9 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="testDivideByZero" classname="sq.jenkins.CalculatorTest" time="0.008"/>
-  <testcase name="testAdd" classname="sq.jenkins.CalculatorTest" time="0.0"/>
-  <testcase name="testSubtract" classname="sq.jenkins.CalculatorTest" time="0.0"/>
-  <testcase name="testDivide" classname="sq.jenkins.CalculatorTest" time="0.0"/>
-  <testcase name="testMultiply" classname="sq.jenkins.CalculatorTest" time="0.0"/>
+  <testcase name="testDivideByZero" classname="sq.jenkins.CalculatorTest" time="0.021"/>
+  <testcase name="testAdd" classname="sq.jenkins.CalculatorTest" time="0.001"/>
+  <testcase name="testSubtract" classname="sq.jenkins.CalculatorTest" time="0.002"/>
+  <testcase name="testDivide" classname="sq.jenkins.CalculatorTest" time="0.003"/>
+  <testcase name="testMultiply" classname="sq.jenkins.CalculatorTest" time="0.001"/>
 </testsuite>
